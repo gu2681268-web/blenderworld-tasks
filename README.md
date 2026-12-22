@@ -1,2 +1,5 @@
-# blenderworld-tasks
-BlenderWorld 57 道任务的中文整理：直达链接、逐题说明、输入素材与效果查看方式
+# BlenderWorld Tasks
+
+BlenderWorld 57 道任务的中文逐题说明与直达链接。
+
+[查看 57 道任务说明](./BlenderWorld_三类任务链接.md)
